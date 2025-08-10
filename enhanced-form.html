@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hospital Patient Registration Form</title>
+</head>
+<body>
+
+<header>
+  <h1>City Hospital Patient Registration</h1>
+  <p>Welcome to City Hospital. Please fill out the form below to register as a patient.</p>
+</header>
+
+<main>
+  <section aria-labelledby="departments-heading">
+    <h2 id="departments-heading">Hospital Departments</h2>
+    <ul>
+      <li>Emergency</li>
+      <li>Cardiology</li>
+      <li>Neurology</li>
+      <li>Pediatrics</li>
+      <li>Orthopedics</li>
+    </ul>
+
+    <h3>Doctor Availability (Weekly Schedule)</h3>
+    <table border="1" cellpadding="5" cellspacing="0">
+      <thead>
+        <tr>
+          <th>Doctor</th>
+          <th>Monday</th>
+          <th>Tuesday</th>
+          <th>Wednesday</th>
+          <th>Thursday</th>
+          <th>Friday</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Dr. Smith</td>
+          <td>9am - 1pm</td>
+          <td>9am - 1pm</td>
+          <td>Off</td>
+          <td>9am - 1pm</td>
+          <td>9am - 12pm</td>
+        </tr>
+        <tr>
+          <td>Dr. Johnson</td>
+          <td>Off</td>
+          <td>10am - 3pm</td>
+          <td>10am - 3pm</td>
+          <td>Off</td>
+          <td>10am - 3pm</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <img src="Hospital_Picture.jpg" alt="City Hospital building exterior" width="600" height="400" />
+  
+    <!-- Added video element here -->
+    <h3>Hospital Tests</h3>
+    <video width="600" height="340" controls>
+      <source src="Hospital_tests.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+    <h3>Hospital Steady Heart Rate</h3>
+  <audio controls>
+    <source src="steady_heartrate_audio.mp3" type="audio/mpeg" />
+    Your browser does not support the audio element.
+  </audio>
+</section>
+</section>
+
+  <section aria-labelledby="registration-heading">
+    <h2 id="registration-heading">Patient Registration Form</h2>
+
+    <form action="#" method="post" >
+      <fieldset>
+        <legend>Personal Information</legend>
+
+        <label for="fullname">Full Name:</label><br />
+        <input
+          type="text"
+          id="fullname"
+          name="fullname"
+          placeholder="John Doe"
+          required
+          autocomplete="name"
+        /><br /><br />
+
+        <label for="dob">Date of Birth:</label><br />
+        <input type="date" id="dob" name="dob" required max="2025-12-31" autocomplete="bday" /><br /><br />
+
+        <label for="gender">Gender:</label><br />
+        <select id="gender" name="gender" required autocomplete="sex">
+          <option value="">-- Select Gender --</option>
+          <option value="female">Female</option>
+          <option value="male">Male</option>
+          <option value="other">Other</option>
+          <option value="prefer_not">Prefer not to say</option>
+        </select><br /><br />
+
+        <label for="email">Email Address:</label><br />
+        <input
+          type="email"
+          id="email"
+          name="email"
+          placeholder="john@example.com"
+          required
+          autocomplete="email"
+        /><br /><br />
+
+        <label for="phone">Phone Number:</label><br />
+        <input
+          type="tel"
+          id="phone"
+          name="phone"
+          placeholder="+1-555-555-5555"
+          pattern="^\+?[0-9\s\-]{7,15}$"
+          required
+          autocomplete="tel"
+        /><br /><br />
+      </fieldset>
+
+      <fieldset>
+        <legend>Medical Details</legend>
+
+        <label for="bloodgroup">Blood Group:</label><br />
+        <select id="bloodgroup" name="bloodgroup" required>
+          <option value="">-- Select Blood Group --</option>
+          <option value="A+">A+</option>
+          <option value="A-">A-</option>
+          <option value="B+">B+</option>
+          <option value="B-">B-</option>
+          <option value="AB+">AB+</option>
+          <option value="AB-">AB-</option>
+          <option value="O+">O+</option>
+          <option value="O-">O-</option>
+        </select><br /><br />
+
+        <label for="allergies">Known Allergies:</label><br />
+        <textarea
+          id="allergies"
+          name="allergies"
+          rows="3"
+          placeholder="List any allergies here or type 'None'"
+          autocomplete="off"
+        ></textarea><br /><br />
+
+        <label for="existing-conditions">Existing Conditions:</label><br />
+        <textarea
+          id="existing-conditions"
+          name="conditions"
+          rows="3"
+          placeholder="List any existing medical conditions"
+          autocomplete="off"
+        ></textarea><br /><br />
+      </fieldset>
+
+      <fieldset>
+        <legend>Appointment Preferences</legend>
+
+        <label for="preferred-date">Preferred Appointment Date:</label><br />
+        <input type="date" id="preferred-date" name="preferred_date" min="" /><br /><br />
+
+        <label for="preferred-time">Preferred Time Slot:</label><br />
+        <select id="preferred-time" name="preferred_time">
+          <option value="">-- Select Time Slot --</option>
+          <option value="morning">Morning (8am - 12pm)</option>
+          <option value="afternoon">Afternoon (12pm - 4pm)</option>
+          <option value="evening">Evening (4pm - 7pm)</option>
+        </select><br /><br />
+
+        <label for="doctor">Preferred Doctor (readonly):</label><br />
+        <input type="text" id="doctor" name="doctor" value="Dr. Smith" readonly /><br /><br />
+      </fieldset>
+
+      <button type="submit">Register</button>
+    </form>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2025 City Hospital. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
